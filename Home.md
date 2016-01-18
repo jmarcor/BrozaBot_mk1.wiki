@@ -17,3 +17,9 @@ Besides the code here you must configure the Bluetooth board with the appropriat
 Photos, schematics and videos are to be added in the incoming days!
 
 ![Electronics sketch](https://github.com/jmarcor/BrozaBot_mk1/blob/master/fritzing/Brozabot_mk1_fritzing.jpg?raw=true)
+
+Construction detail photos:
+https://goo.gl/photos/vXvfPJJbtNs8bJYG7
+
+Watch the vídeo!
+https://youtu.be/AorIjKDMb4k
