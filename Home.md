@@ -19,5 +19,5 @@ Besides the code here you must configure the Bluetooth board with the appropriat
 Construction detail photos:
 https://goo.gl/photos/vXvfPJJbtNs8bJYG7
 
-Watch the vídeo!
+Watch the video!
 https://youtu.be/AorIjKDMb4k
